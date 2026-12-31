@@ -1,0 +1,2 @@
+def duracion_sesion(total_series, tiempo_serie, tiempo_descanso, tiempo_calentamiento, tiempo_estiramiento):
+    return round(((total_series*(tiempo_serie + tiempo_descanso))/60 + tiempo_calentamiento + tiempo_estiramiento+ 5* len(#lista de ejercicios)))

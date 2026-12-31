@@ -39,9 +39,15 @@ Es importante destacar que la herramienta tendrá una finalidad de orientación 
 - pytest.
 - ruff.
 
-### Uso
+### Uso:
 
-*Pendiente de definir una vez implementada la aplicación.*
+Crear rutinas personalizadas a partir de los requisitos proporcionados por el usuario.
+
+### Historias de usuario:
+- indicar cuántos minutos tenga disponibles para entrenar, para recibir una rutina que pueda completar sin pasarse de mi horario.
+- seleccionar el equipamiento al que tenga acceso en ese momento, para que la app no me recomiende ejercicios que no puedo realizar.
+- elegir qué músculos le interesa entrenar y que la app le recomiende los ejercicios teniendo eso en cuenta.
+- definir el objetivo de la sesión.
 
 ## Implementación
 
@@ -81,7 +87,7 @@ El funcionamiento general del sistema se puede dividir en las siguientes etapas:
    - Se evaluará el grado de adaptación a los objetivos y al tiempo disponible.
    - Se podrá valorar la incorporación de mecanismos de retroalimentación para mejorar futuras recomendaciones.
 
-### Consideraciones sobre seguridad
+### Consideraciones sobre la app
 
 El sistema no realizará diagnósticos ni recomendará ejercicios de rehabilitación.
 
